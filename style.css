@@ -1,0 +1,347 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Pacifico&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(135deg, #ffe0ed, #fff0f5, #f9d9ff);
+    min-height: 100vh;
+    color: #9d426e;
+    overflow-x: hidden;
+}
+
+.hearts {
+    position: fixed;
+    top: 12px;
+    width: 100%;
+    text-align: center;
+    font-size: 25px;
+    z-index: 10;
+    pointer-events: none;
+    animation: float 3s infinite ease-in-out;
+}
+
+@keyframes float {
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.page {
+    display: none;
+    min-height: 100vh;
+    padding: 75px 15px 35px;
+    justify-content: center;
+    align-items: center;
+}
+
+.page.active {
+    display: flex;
+}
+
+.login-card,
+.content-card {
+    background: rgba(255, 255, 255, 0.9);
+    width: 100%;
+    max-width: 700px;
+    padding: 35px 25px;
+    border-radius: 28px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(196, 91, 139, 0.2);
+    border: 2px solid white;
+}
+
+.login-card {
+    max-width: 420px;
+}
+
+.big-heart {
+    font-size: 65px;
+    margin-bottom: 15px;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 30px;
+    color: #e45b96;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #c34d83;
+    margin: 18px 0;
+    font-size: 21px;
+}
+
+p {
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+.small-text {
+    font-size: 13px;
+    color: #ba76a0;
+}
+
+input {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin: 15px 0;
+    border: 2px solid #ffc2dc;
+    border-radius: 15px;
+    font-family: inherit;
+    outline: none;
+    font-size: 15px;
+}
+
+input:focus {
+    border-color: #e45b96;
+}
+
+button {
+    background: linear-gradient(135deg, #ff80ad, #e74d92);
+    color: white;
+    padding: 14px 22px;
+    border: none;
+    border-radius: 30px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 15px 5px;
+    box-shadow: 0 5px 12px rgba(226, 83, 144, 0.25);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.06);
+}
+
+#loginError {
+    color: #df3670;
+    font-weight: 700;
+}
+
+/* PHOTO COLLAGE */
+
+.gallery-card {
+    max-width: 850px;
+}
+
+.photo-collage {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 25px 5px;
+    align-items: center;
+}
+
+.polaroid {
+    background: white;
+    padding: 9px 9px 18px;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.13);
+    transition: 0.4s;
+}
+
+.polaroid img {
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    border-radius: 3px;
+    display: block;
+}
+
+.polaroid span {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    margin-top: 12px;
+    color: #c34d83;
+}
+
+.polaroid:hover {
+    transform: rotate(0deg) scale(1.1);
+    z-index: 2;
+}
+
+.p1 { transform: rotate(-5deg); }
+.p2 { transform: rotate(4deg); }
+.p3 { transform: rotate(-3deg); }
+.p4 { transform: rotate(5deg); }
+.p5 { transform: rotate(-4deg); }
+.p6 { transform: rotate(3deg); }
+.p7 {
+    transform: rotate(-2deg);
+    grid-column: 2;
+}
+
+.gallery-message {
+    font-family: 'Pacifico', cursive;
+    color: #e45b96;
+    font-size: 17px;
+}
+
+/* VIDEOS */
+
+.video-box {
+    background: #fff0f6;
+    padding: 15px;
+    border-radius: 20px;
+    margin: 20px 0;
+}
+
+.video-box video {
+    width: 100%;
+    max-height: 350px;
+    border-radius: 15px;
+    background: #000;
+}
+
+/* YES AND NO */
+
+.question-card {
+    max-width: 600px;
+    overflow: hidden;
+}
+
+.answer-buttons {
+    position: relative;
+    height: 120px;
+    margin-top: 20px;
+}
+
+#yesButton {
+    position: absolute;
+    left: 25%;
+    top: 10px;
+    background: #ff65a0;
+}
+
+#noButton {
+    position: absolute;
+    left: 55%;
+    top: 10px;
+    background: #aaa;
+}
+
+.celebration {
+    display: none;
+    margin-top: 25px;
+    animation: pop 0.7s ease;
+}
+
+.celebration h1 {
+    font-size: 27px;
+}
+
+@keyframes pop {
+    from {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 600px) {
+    .login-card,
+    .content-card {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .photo-collage {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    .polaroid img {
+        height: 125px;
+    }
+
+    .p7 {
+        grid-column: 1 / 3;
+        width: 65%;
+        justify-self: center;
+    }
+}
+
+.party-float {
+    position: fixed;
+    top: -40px;
+    font-size: 25px;
+    z-index: 100;
+    pointer-events: none;
+    animation: emojiRain 4s linear forwards;
+}
+
+@keyframes emojiRain {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+/* BIRTHDAY GIRL PHOTO */
+
+.birthday-photo {
+    width: 220px;
+    margin: 25px auto;
+    padding: 10px;
+    background: white;
+    border: 3px solid #ff9fc5;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(226, 83, 144, 0.3);
+    transform: rotate(-3deg);
+    transition: 0.4s;
+}
+
+.birthday-photo:hover {
+    transform: rotate(0deg) scale(1.05);
+}
+
+.birthday-photo img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 18px;
+    display: block;
+}
+
+.birthday-photo span {
+    display: block;
+    padding: 12px 0 5px;
+    font-family: 'Pacifico', cursive;
+    color: #e45b96;
+    font-size: 17px;
+}
+
+@media (max-width: 600px) {
+    .birthday-photo {
+        width: 190px;
+    }
+
+    .birthday-photo img {
+        height: 220px;
+    }
+}

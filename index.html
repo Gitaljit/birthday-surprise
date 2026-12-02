@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Princess's Birthday ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="hearts">💗 ✨ 💕 🌸 💖</div>
+
+    <!-- PAGE 1: LOGIN -->
+    <section id="loginPage" class="page active">
+        <div class="login-card">
+            <div class="big-heart">💝</div>
+            <h1>Hey, My Princess!</h1>
+            <p>I have a little surprise for you...</p>
+            <p class="small-text">Only you can unlock this magical world 💗</p>
+
+            <input type="text" id="username" placeholder="Enter your username">
+            <input type="password" id="password" placeholder="Enter your password">
+
+            <button onclick="login()">Unlock My Surprise 🔐</button>
+            <p id="loginError"></p>
+        </div>
+    </section>
+
+<!-- PAGE 2: BIRTHDAY WISH -->
+<section id="wishPage" class="page">
+    <div class="content-card">
+
+        <div class="big-heart">🎂💗</div>
+
+        <h1>Happy Birthday, My Love! ❤️</h1>
+
+        <h2>To My Beautiful Princess 🌷</h2>
+
+        <!-- GIRLFRIEND PHOTO -->
+        <div class="birthday-photo">
+            <img src="images/birthday-girl.jpeg"
+                alt="My Beautiful Birthday Girl">
+            <span>My Pretty Girl 💕</span>
+        </div>
+
+        <p>
+            Happy Birthday to the most beautiful girl in my world!
+            You make my days brighter, my smiles bigger and my life
+            more beautiful just by being in it.
+        </p>
+
+        <p>
+            I wish you endless happiness, unlimited smiles and
+            everything your heart dreams of.
+        </p>
+
+        <p>
+            No matter how many birthdays come and go, I hope I get
+            to celebrate many more of them with you.
+        </p>
+
+        <h2>I love you so much! 🥹💕</h2>
+
+        <button onclick="showPage('galleryPage')">
+            Open Our Memories 📸
+        </button>
+
+    </div>
+</section>
+
+    <!-- PAGE 3: PHOTO GALLERY -->
+    <section id="galleryPage" class="page">
+        <div class="content-card gallery-card">
+            <h1>My Favourite Memories 💗</h1>
+            <p>Every picture tells a beautiful story...</p>
+
+            <div class="photo-collage">
+                <div class="polaroid p1">
+                    <img src="images/photo1.jpeg" alt="Our memory 1">
+                    <span>My favourite smile 💕</span>
+                </div>
+
+                <div class="polaroid p2">
+                    <img src="images/photo2.jpeg" alt="Our memory 2">
+                    <span>Beautiful moments 🌸</span>
+                </div>
+
+                <div class="polaroid p3">
+                    <img src="images/photo3.jpeg" alt="Our memory 3">
+                    <span>My happiness 💖</span>
+                </div>
+
+                <div class="polaroid p4">
+                    <img src="images/photo4.jpeg" alt="Our memory 4">
+                    <span>Sweet memories 🥰</span>
+                </div>
+
+                <div class="polaroid p5">
+                    <img src="images/photo5.jpeg" alt="Our memory 5">
+                    <span>My sunshine ☀️</span>
+                </div>
+
+                <div class="polaroid p6">
+                    <img src="images/photo6.jpeg" alt="Our memory 6">
+                    <span>Forever special 💗</span>
+                </div>
+
+                <div class="polaroid p7">
+                    <img src="images/photo7.jpeg" alt="Our memory 7">
+                    <span>My pretty girl 🌷</span>
+                </div>
+            </div>
+
+            <p class="gallery-message">
+                If I could choose again, I would still choose you. ❤️
+            </p>
+
+            <button onclick="showPage('videoPage')">
+                Watch Your Special Videos 🎬
+            </button>
+        </div>
+    </section>
+
+    <!-- PAGE 4: VIDEOS -->
+    <section id="videoPage" class="page">
+        <div class="content-card">
+            <h1>Little Moments, Big Memories 🎥</h1>
+            <p>Some moments deserve to be watched again and again.</p>
+
+            <div class="video-box">
+                <h2>Video 1 💕</h2>
+                <video controls playsinline>
+                    <source src="videos/video1.mp4" type="video/mp4">
+                    Your browser does not support video.
+                </video>
+            </div>
+
+            <div class="video-box">
+                <h2>Video 2 🌸</h2>
+                <video controls playsinline>
+                    <source src="videos/video2.mp4" type="video/mp4">
+                    Your browser does not support video.
+                </video>
+            </div>
+
+            <p>You are my favourite person and my favourite story. 🥹</p>
+
+            <button onclick="showPage('questionPage')">
+                One Last Question... 💌
+            </button>
+        </div>
+    </section>
+
+    <!-- PAGE 5: DO YOU LOVE ME -->
+    <section id="questionPage" class="page">
+        <div class="content-card question-card">
+            <div class="big-heart">🥺💗</div>
+            <h1>One Important Question!</h1>
+            <h2>Do You Love Me? 🥹</h2>
+            <p>Think carefully before answering! 🙈</p>
+
+            <div class="answer-buttons">
+                <button id="yesButton" onclick="celebrate()">
+                    YES 💖
+                </button>
+
+                <button id="noButton">
+                    NO 🙈
+                </button>
+            </div>
+
+            <div id="celebration" class="celebration">
+                <h1>YAAAAAY!!! 😍💗</h1>
+                <h2>I KNEW IT! 🥰</h2>
+                <p>
+                    I LOVE YOU SO MUCH, MY PRINCESS! ❤️
+                    You are my favourite person, my happiness
+                    and my sweetest blessing.
+                </p>
+                <h1>💋 💕 🧸 🌹 💗 🎉</h1>
+                <p>Happy Birthday once again, my love! ❤️</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
